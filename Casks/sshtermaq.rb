@@ -1,9 +1,9 @@
 cask "sshtermaq" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.0"
-  sha256 arm:   "0581d2af97af35ce5c08cb2f85fcee2eaf7dd4367938240b5feafa790108473a",
-         intel: "00fa5ef15804d47d1e6d85598779c25cd297273cdeb1febebae10df555d2ddad"
+  version "1.2.0"
+  sha256 arm:   "dafda44590571db0193a33e75cf9a7f7b4718de844596872445b49e33c27d14c",
+         intel: "49b8ceb7f9cf0939c0f5ff193cdcd400666ae9b5543ad84321abed7a4cd5f5bf"
 
   url "https://github.com/f1resh/sshtermaq/releases/download/#{version}/SSHTermaq-#{version}-mac-#{arch}.dmg"
   name "SSHTermaq"
